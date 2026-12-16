@@ -32,13 +32,13 @@ With LUNA’s tracks set to **Trim**, Write on Stop extends the final Volume Tri
 
 Learn MIDI notes, CC buttons, or held-modifier combinations. A single button can cycle automation modes, Write on Stop destinations, or Capture scope. LED feedback supports active states and optional Latch and Touch pulsing. Open the panel once in LUNA to start listening. Mapped actions can keep working after you close it.
 
-Settings save automatically and include background choices, message visibility, and a feature guide. Before updating, use **Export Settings** to copy your preferences and MIDI mappings into a `.json` file. **Import Settings** restores them as soon as you choose a valid backup.
+Settings save automatically and include background choices, message visibility, and a feature guide. Starting with v0.1.1, panel preferences and MIDI mappings are stored in LUNA so they can survive add-on updates. **Export Settings** and **Import Settings** let you back up and restore them as JSON.
 
 ## Install
 
-Requires LUNA 3.1.2 or later. Download `Advanced-Automation-0.1.0.lunaaddon` from this repository’s Releases page and open it to install in LUNA. Launch **Advanced Automation** from LUNA’s Add Ons browser.
+Requires LUNA 3.1.2 or later. Download `Advanced-Automation-0.1.1.lunaaddon` and open it to install in LUNA. Launch **Advanced Automation** from LUNA’s Add Ons browser. [GitHub Releases](https://github.com/fourdogslong/Luna-Advanced-Automation-Add-On/releases)
 
-If you used a development build, export your settings before installing this release and import them afterward. LUNA gives the release its own settings storage under the new add-on ID.
+If you’re updating from v0.1.0 or an older development build, export your settings before installing v0.1.1, then import that backup after installation.
 
 ## Support
 
